@@ -19,6 +19,8 @@
     'nav.aboutme':         { en: 'About Me', es: 'Sobre mí' },
     'nav.contact':         { en: 'Contact', es: 'Contacto' },
     'nav.artist':          { en: 'Artist', es: 'Artista' },
+    'nav.shop':            { en: 'Shop', es: 'Comprar' },
+    'nav.catalog':         { en: 'Catalogue · Prints & Paintings', es: 'Catálogo · Prints y Pinturas' },
     'hub.artist':          { en: 'Artist', es: 'Artista' },
 
     /* ─── Hub Cards ─── */
@@ -195,6 +197,11 @@
       var key2 = LABEL_MAP[nextLabel.dataset.section];
       if (key2 && T[key2]) nextLabel.textContent = T[key2][lang];
     }
+
+    /* Catalog link opens in the visitor's language */
+    document.querySelectorAll('[data-catalog-link]').forEach(function (a) {
+      a.href = 'https://catalogo-juanaperfecta.netlify.app/?lang=' + lang;
+    });
 
     /* Update toggle button aria-label */
     var btn = document.getElementById('lang-toggle');
