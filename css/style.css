@@ -382,6 +382,29 @@ ul, ol {
   fill: var(--accent);
 }
 
+.topbar__social a.topbar__shop {
+  width: auto;
+  height: auto;
+  padding: 0.45rem 0.9rem;
+  margin-right: 0.35rem;
+  border: 1px solid currentColor;
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: color var(--dur-normal) ease, background var(--dur-normal) ease, border-color var(--dur-normal) ease;
+}
+.topbar__social a.topbar__shop:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--text-light);
+}
+body.room-is-dark .topbar__social a.topbar__shop {
+  color: var(--text-light);
+}
+
 /* Topbar on dark rooms (hero only) */
 body.room-is-dark .topbar__logo {
   color: var(--text-light);
@@ -1502,6 +1525,12 @@ body.room-is-dark .sound-toggle {
   .topbar__lang-toggle {
     width: 2.75rem;
     height: 2.75rem;
+  }
+  .topbar__social a.topbar__shop {
+    width: auto;
+    height: 2.75rem;
+    padding: 0 0.85rem;
+    margin-right: 0.15rem;
   }
   .topbar__counter {
     display: none;

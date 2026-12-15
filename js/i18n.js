@@ -19,6 +19,7 @@
     'nav.aboutme':         { en: 'About Me', es: 'Sobre mí' },
     'nav.contact':         { en: 'Contact', es: 'Contacto' },
     'nav.artist':          { en: 'Artist', es: 'Artista' },
+    'nav.shopBtn':         { en: 'Shop', es: 'Catálogo' },
     'nav.shop':            { en: 'Shop', es: 'Comprar' },
     'nav.catalog':         { en: 'Catalogue · Prints & Paintings', es: 'Catálogo · Prints y Pinturas' },
     'hub.artist':          { en: 'Artist', es: 'Artista' },
